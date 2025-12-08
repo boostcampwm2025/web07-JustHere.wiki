@@ -1,10 +1,12 @@
-## 📘 Project Overview
-- [[Home]]
+## 💻 개발 문서
 
+### 학습 정리
+
+- [Turbo Repo를 도입하게 된 계기](https://autumn-fiction-676.notion.site/Turbo-Repo-2c337262a179806f87e6cfca959b0054?pvs=74)
 
 ---
 
-## 📖 Team Rule
+## 📖 팀 문화
 
 - [[그라운드 룰]]
 - [[주간 계획표]]
@@ -12,7 +14,7 @@
 
 ---
 
-## 📂 Work Archive
+## 📂 그룹 기록
 
 ### 스크럼 및 회의록
 
@@ -22,8 +24,3 @@
 ### 주간 회고
 
 - 1주차 회고
-
----
-
-## 📚 Study
-
