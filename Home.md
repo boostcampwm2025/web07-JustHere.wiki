@@ -1,7 +1,8 @@
 ## 프로젝트 소개
 
-> 아이디어 빌딩 중입니다… <br/>
-> Coming Soon!
+<p align="center">
+<img alt="525699953-7e86ffcf-78f6-461e-96f6-60ff1ce881e9" src="https://github.com/user-attachments/assets/93dafe92-4cf7-4833-b6a9-fa350c5432e9" />
+</p>
 
 ### 프로젝트 목표
 
