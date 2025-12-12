@@ -33,3 +33,7 @@
 ### 주간 회고
 
 - 1주차 회고
+
+### 데모
+
+- [1주차 발표 PPT](https://www.genspark.ai/slides?project_id=5c146947-3466-42dd-958b-ccbd01b186d3)
