@@ -6,6 +6,14 @@
 
 ---
 
+## 💭 기획 문서
+
+- [기획서](https://autumn-fiction-676.notion.site/2c637262a17980daa787f43297c8d62e?source=copy_link)
+- [화면 설계서](https://autumn-fiction-676.notion.site/2c637262a17980f89beec5d971a7aba0?source=copy_link)
+- [유저 시나리오](https://autumn-fiction-676.notion.site/2c637262a17980609635fb4635b7c033?source=copy_link)
+
+---
+
 ## 📖 팀 문화
 
 - [[팀 캔버스]]
