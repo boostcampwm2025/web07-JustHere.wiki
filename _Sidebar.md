@@ -2,7 +2,7 @@
 
 ### 학습 정리
 
-- [Turbo Repo를 도입하게 된 계기](https://autumn-fiction-676.notion.site/Turbo-Repo-2c337262a179806f87e6cfca959b0054?pvs=74)
+- [Turbo Repo를 도입하게 된 계기](https://autumn-fiction-676.notion.site/Turbo-Repo-2c337262a179806f87e6cfca959b0054?source=copy_link)
 
 ---
 
