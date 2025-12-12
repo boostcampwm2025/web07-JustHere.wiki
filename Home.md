@@ -28,7 +28,7 @@
 | J051 | J262 | J005 | J097 | J222 |
 | :-----: | :-----: | :-----: | :-----: | :-----: |
 | [<img src="https://github.com/ppochaco.png" width="100px">](https://github.com/ppochaco) | [<img src="https://github.com/ho0010.png" width="100px">](https://github.com/ho0010) | [<img src="https://github.com/kang-min-seok.png" width="100px">](https://github.com/kang-min-seok) | [<img src="https://github.com/U-Geon.png" width="100px">](https://github.com/U-Geon) | [<img src="https://github.com/withonewith.png" width="100px">](https://github.com/withonewith) |
-| 김아진 | 지호준 | 강민석 **(PM)** | 류건 | 이혜린 |
+| 김아진 | 지호준 | 강민석 **(PL)** | 류건 | 이혜린 |
 
 </div>
 
