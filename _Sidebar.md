@@ -32,7 +32,7 @@
 
 ### 주간 회고
 
-- 1주차 회고
+- [1주차 회고](https://www.notion.so/KPT-2c737262a17980f29c1acc4021f18977?source=copy_link)
 
 ### 데모
 
