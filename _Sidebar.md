@@ -8,9 +8,9 @@
 
 ## 💭 기획 문서
 
-- [기획서](https://autumn-fiction-676.notion.site/2c637262a17980daa787f43297c8d62e?source=copy_link)
-- [화면 설계서](https://autumn-fiction-676.notion.site/2c637262a17980f89beec5d971a7aba0?source=copy_link)
-- [유저 시나리오](https://autumn-fiction-676.notion.site/2c637262a17980609635fb4635b7c033?source=copy_link)
+- [기획서](https://www.notion.so/2df37262a179806cbe76ed7115570e25?source=copy_link)
+- [유저 시나리오](https://www.notion.so/2e137262a179806dba15d801dc170602?source=copy_link)
+- [페이지 디자인](https://www.figma.com/design/WfhqUuOyyqQ8i8nnZ2eVvo/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=7npsszci571V0c1l-1)
 
 ---
 
@@ -33,7 +33,11 @@
 ### 주간 회고
 
 - [1주차 회고](https://www.notion.so/KPT-2c737262a17980f29c1acc4021f18977?source=copy_link)
+- [2주차 회고](https://www.notion.so/2ce37262a1798098b1dcf860b3b4c633?source=copy_link)
+- [3주차 회고](https://www.notion.so/3-2e337262a1798008b6ccdd815e5e2ec2?source=copy_link)
 
 ### 데모
 
 - [1주차 발표 PPT](https://www.genspark.ai/slides?project_id=5c146947-3466-42dd-958b-ccbd01b186d3)
+- [2주차 발표 PPT](https://www.figma.com/slides/Wu9CTEAPPQPDAMH93uPf9l/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%ED%94%BC%ED%8B%B0?node-id=2-95&t=TldhsfyTTfLwJDs2-1)
+- [3주차 발표 PPT](https://www.figma.com/slides/diik6Y5LayXF5ZfuUJWl26/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=1-346&t=hDZM6eYdWCEA27EA-1)
