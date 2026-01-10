@@ -1,8 +1,9 @@
 ## 프로젝트 소개
 
 <p align="center">
-<img alt="525699953-7e86ffcf-78f6-461e-96f6-60ff1ce881e9" src="https://github.com/user-attachments/assets/93dafe92-4cf7-4833-b6a9-fa350c5432e9" />
+<img  alt="image" src="https://github.com/user-attachments/assets/98e336f6-bec4-4524-815f-dbfd1f83cd53" />
 </p>
+
 
 ### 프로젝트 목표
 
