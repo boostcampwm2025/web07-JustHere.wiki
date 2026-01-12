@@ -3,6 +3,9 @@
 ### 학습 정리
 
 - [Turbo Repo를 도입하게 된 계기](https://autumn-fiction-676.notion.site/Turbo-Repo-2c337262a179806f87e6cfca959b0054?source=copy_link)
+- [DB 호스팅 및 네트워크 구성 전략](https://www.notion.so/2e337262a17980218c8fd88cd479e9a5?source=copy_link)
+- [Prisma 도입 계기와 설정](https://www.notion.so/Prisma-2e537262a179800dbff3fd7a79fc98cc?source=copy_link)
+- [아이콘 svg 자동화 및 최적화](https://www.notion.so/2e537262a17980cca84de63722d06ba0?source=copy_link)
 
 ---
 
