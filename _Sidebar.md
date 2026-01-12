@@ -1,6 +1,6 @@
 ## 💻 개발 문서
 
-### 학습 정리
+### ADR
 
 - [Turbo Repo를 도입하게 된 계기](https://autumn-fiction-676.notion.site/Turbo-Repo-2c337262a179806f87e6cfca959b0054?source=copy_link)
 - [DB 호스팅 및 네트워크 구성 전략](https://www.notion.so/2e337262a17980218c8fd88cd479e9a5?source=copy_link)
