@@ -9,6 +9,7 @@
 - [Prisma 도입 계기와 설정](https://www.notion.so/Prisma-2e537262a179800dbff3fd7a79fc98cc?source=copy_link)
 - [아이콘 svg 자동화 및 최적화](https://www.notion.so/2e537262a17980cca84de63722d06ba0?source=copy_link)
 - [소켓 데이터를 Tanstack Query로 관리하기](https://www.notion.so/room-query-2e737262a179806f9d47caabd453d3f5)
+- [Y.Doc 영속성 부여 & DB I/O 최적화](https://www.notion.so/Y-Doc-DB-I-O-2e837262a1798065a7e7da6382ee41c5?source=copy_link)
 
 ---
 
