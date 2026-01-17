@@ -39,9 +39,11 @@
 - [1주차 회고](https://www.notion.so/KPT-2c737262a17980f29c1acc4021f18977?source=copy_link)
 - [2주차 회고](https://www.notion.so/2ce37262a1798098b1dcf860b3b4c633?source=copy_link)
 - [3주차 회고](https://www.notion.so/3-2e337262a1798008b6ccdd815e5e2ec2?source=copy_link)
+- [4주차 회고](https://www.notion.so/4-2ea37262a17980658866f8d2dd856156?source=copy_link)
 
 ### 데모
 
 - [1주차 발표 PPT](https://www.genspark.ai/slides?project_id=5c146947-3466-42dd-958b-ccbd01b186d3)
 - [2주차 발표 PPT](https://www.figma.com/slides/Wu9CTEAPPQPDAMH93uPf9l/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%ED%94%BC%ED%8B%B0?node-id=2-95&t=TldhsfyTTfLwJDs2-1)
 - [3주차 발표 PPT](https://www.figma.com/slides/diik6Y5LayXF5ZfuUJWl26/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=1-346&t=hDZM6eYdWCEA27EA-1)
+- [4주차 발표 PPT](https://www.figma.com/slides/cpVzNNqoLjjZVLBP704jEv/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EC%B5%9C%EC%A2%85?node-id=0-1&t=r0MSjh0cwmhjJtzt-1)
