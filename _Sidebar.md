@@ -2,7 +2,7 @@
 
 ### 붙캠마을 방범대 Tech Blog
 
-> [ADR 문서](https://github.com/boostcampwm2025/web07-JustHere/wiki/ADR-%EB%AC%B8%EC%84%9C)
+- [ADR 문서](https://github.com/boostcampwm2025/web07-JustHere/wiki/ADR-%EB%AC%B8%EC%84%9C)
 
 ---
 
