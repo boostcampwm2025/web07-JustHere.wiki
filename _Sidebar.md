@@ -2,7 +2,7 @@
 
 ### ADR
 
-> [ADR 전체 문서](https://www.notion.so/2c337262a17980369489d0f0cc57432d?v=2c337262a17980b0bcb0000c27aff55c&source=copy_link)
+> [ADR 문서](https://github.com/boostcampwm2025/web07-JustHere/wiki/ADR-%EB%AC%B8%EC%84%9C)
 
 - [Turbo Repo를 도입하게 된 계기](https://autumn-fiction-676.notion.site/Turbo-Repo-2c337262a179806f87e6cfca959b0054?source=copy_link)
 - [DB 호스팅 및 네트워크 구성 전략](https://www.notion.so/2e337262a17980218c8fd88cd479e9a5?source=copy_link)
