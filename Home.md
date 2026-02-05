@@ -1,9 +1,8 @@
 ## 프로젝트 소개
 
 <p align="center">
-<img  alt="image" src="https://github.com/user-attachments/assets/98e336f6-bec4-4524-815f-dbfd1f83cd53" />
+<img alt="딱여기로고" src="https://github.com/user-attachments/assets/b9c14e92-0c88-40e2-b43d-ef9681ea323d" />
 </p>
-
 
 ### 프로젝트 목표
 
@@ -14,15 +13,17 @@
 - 기술적 완성도 높은 서비스 만들기
 - 사용자가 진짜 쓰고 싶어하는 서비스 만들기
 
+<br />
+
 ## 팀 소개
 
 <h3 align="center">
-안녕하세요. <code>붙캠마을 방범대</code>입니다!
+안녕하세요. <code>붙캠마을 방범대</code>입니다👋</br/>
 </h3>
 
-<p align="center">
-<img width="734" height="370" alt="image (4)" src="https://github.com/user-attachments/assets/038d7811-e5da-4f21-9c6e-55e8fa42c65b" />
-</p>
+### 팀원 소개
+
+>  FE와 BE 경계 없이, 문제 해결 중심으로 모두가 풀스택으로 작업합니다.
 
 <div align="center">
 
@@ -35,7 +36,7 @@
 
 ### 팀 목표
 
-> 그룹프로젝트에서 다 같이 해냈으면 하는 성장 목표
+> 프로젝트에서 다 같이 해냈으면 하는 성장 목표
 
 - 재미있게 개발하기
 - 근거를 가지고 의사 결정하기
