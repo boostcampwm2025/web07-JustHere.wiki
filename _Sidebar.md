@@ -41,10 +41,10 @@
 
 ### 발표 자료
 
-- [1주차 발표 PPT](https://www.genspark.ai/slides?project_id=5c146947-3466-42dd-958b-ccbd01b186d3)
-- [2주차 발표 PPT](https://www.figma.com/slides/Wu9CTEAPPQPDAMH93uPf9l/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%ED%94%BC%ED%8B%B0?node-id=2-95&t=TldhsfyTTfLwJDs2-1)
-- [3주차 발표 PPT](https://www.figma.com/slides/diik6Y5LayXF5ZfuUJWl26/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=1-346&t=hDZM6eYdWCEA27EA-1)
-- [4주차 발표 PPT](https://www.figma.com/slides/cpVzNNqoLjjZVLBP704jEv/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EC%B5%9C%EC%A2%85?node-id=0-1&t=r0MSjh0cwmhjJtzt-1)
-- [5주차 발표 PPT](https://drive.google.com/file/d/1PT3p4MDh_u8V5uoTOiCoaUiRJBmCmHNh/view)
-- [6주차 발표 PPT](https://www.figma.com/slides/iRZtG36HtYBTEHozYtO10R/6%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8?node-id=1-123&t=uXtkmB64A9idJfTr-1)
+- [1주차 데모 PPT](https://www.genspark.ai/slides?project_id=5c146947-3466-42dd-958b-ccbd01b186d3)
+- [2주차 데모 PPT](https://www.figma.com/slides/Wu9CTEAPPQPDAMH93uPf9l/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%ED%94%BC%ED%8B%B0?node-id=2-95&t=TldhsfyTTfLwJDs2-1)
+- [3주차 데모 PPT](https://www.figma.com/slides/diik6Y5LayXF5ZfuUJWl26/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C?node-id=1-346&t=hDZM6eYdWCEA27EA-1)
+- [4주차 데모 PPT](https://www.figma.com/slides/cpVzNNqoLjjZVLBP704jEv/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EC%B5%9C%EC%A2%85?node-id=0-1&t=r0MSjh0cwmhjJtzt-1)
+- [5주차 데모 PPT](https://drive.google.com/file/d/1PT3p4MDh_u8V5uoTOiCoaUiRJBmCmHNh/view)
+- [6주차 데모 PPT](https://www.figma.com/slides/iRZtG36HtYBTEHozYtO10R/6%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8?node-id=1-123&t=uXtkmB64A9idJfTr-1)
 - [최종 발표 PPT](https://www.figma.com/slides/4HVRVwIEAwNhrxrnpMzKXG/%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C?node-id=1-1240&t=rBmXz7WHuL0K2Los-1)
