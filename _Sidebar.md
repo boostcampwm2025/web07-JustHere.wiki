@@ -5,6 +5,15 @@
 
 ---
 
+## 🧪 사용성 테스트와 피드백
+
+- [v1.0.0](https://www.notion.so/v1-0-0-UT-2f737262a1798057a849e22efba8bd50)
+- [v1.1.0](https://www.notion.so/v1-1-0-UT-2fc37262a179802ba84bfa4f1710bfe0)
+- [v1.2.0](https://www.notion.so/v1-2-0-UT-2fd37262a17980ddb7f0fe6837d291b9)
+- [v1.3.0](https://www.notion.so/QA-v1-3-0-2fe37262a17980c6b539e7115edebafb)
+
+---
+
 ## 💭 기획 문서
 
 - [기획서](https://www.notion.so/2df37262a179806cbe76ed7115570e25?source=copy_link)
