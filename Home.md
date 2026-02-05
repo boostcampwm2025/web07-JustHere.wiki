@@ -1,4 +1,4 @@
-## 프로젝트 소개
+## 📌 프로젝트 소개
 
 <p align="center">
 <img alt="딱여기로고" src="https://github.com/user-attachments/assets/b9c14e92-0c88-40e2-b43d-ef9681ea323d" />
@@ -11,7 +11,7 @@
 
 <br />
 
-## 서비스 설명
+## 📌 서비스 설명
 
 ### 🗺️ 지역 설정하고 초대하기 (온보딩)
 
@@ -60,7 +60,7 @@
 
 <br />
 
-## 팀 소개
+## 📌 팀 소개
 
 <h3 align="center">
 안녕하세요. <code>붙캠마을 방범대</code>입니다👋</br/>
