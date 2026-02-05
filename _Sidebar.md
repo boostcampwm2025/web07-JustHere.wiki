@@ -1,8 +1,7 @@
 ## 💻 개발 문서
 
-### 붙캠마을 방범대 Tech Blog
-
-- [ADR 문서](https://github.com/boostcampwm2025/web07-JustHere/wiki/ADR-%EB%AC%B8%EC%84%9C)
+- [기능별로 보기](기능별-기술문서)
+- [주차별로 보기](주차별-기술문서)
 
 ---
 
