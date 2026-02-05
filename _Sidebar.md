@@ -33,11 +33,11 @@
 ### 주간 회고
 
 - [1주차 회고](https://www.notion.so/KPT-2c737262a17980f29c1acc4021f18977?source=copy_link)
-- [2주차 회고](https://www.notion.so/2ce37262a1798098b1dcf860b3b4c633?source=copy_link)
-- [3주차 회고](https://www.notion.so/3-2e337262a1798008b6ccdd815e5e2ec2?source=copy_link)
-- [4주차 회고](https://www.notion.so/4-2ea37262a17980658866f8d2dd856156?source=copy_link)
-- [5주차 회고](https://www.notion.so/2f137262a17980109dc9e00e56e020f0?source=copy_link)
-- [6주차 회고](https://www.notion.so/2f837262a179802fb68afa3da8376d10?source=copy_link)
+- [2주차 3L 회고](https://www.notion.so/2ce37262a1798098b1dcf860b3b4c633?source=copy_link)
+- [3주차 3F 회고](https://www.notion.so/3-2e337262a1798008b6ccdd815e5e2ec2?source=copy_link)
+- [4주차 KPT 회고](https://www.notion.so/4-2ea37262a17980658866f8d2dd856156?source=copy_link)
+- [5주차 3L 회고](https://www.notion.so/2f137262a17980109dc9e00e56e020f0?source=copy_link)
+- [6주차 KPT 회고](https://www.notion.so/2f837262a179802fb68afa3da8376d10?source=copy_link)
 
 ### 발표 자료
 
