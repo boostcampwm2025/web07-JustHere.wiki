@@ -55,4 +55,4 @@
 - [4주차 데모 PPT](https://www.figma.com/slides/cpVzNNqoLjjZVLBP704jEv/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EC%B5%9C%EC%A2%85?node-id=0-1&t=r0MSjh0cwmhjJtzt-1)
 - [5주차 데모 PPT](https://drive.google.com/file/d/1PT3p4MDh_u8V5uoTOiCoaUiRJBmCmHNh/view)
 - [6주차 데모 PPT](https://www.figma.com/slides/iRZtG36HtYBTEHozYtO10R/6%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8?node-id=1-123&t=uXtkmB64A9idJfTr-1)
-- 최종 발표 PPT
+- [최종 발표 PPT](https://www.figma.com/deck/4HVRVwIEAwNhrxrnpMzKXG)
